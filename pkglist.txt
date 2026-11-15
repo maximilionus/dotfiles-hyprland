@@ -4,7 +4,7 @@ hyprshot
 hyprpicker
 hyprlock
 hypridle
-ironbar
+waybar
 rofi
 foot
 foot-terminfo
