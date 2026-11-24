@@ -272,6 +272,7 @@ end)
 
 hl.bind("Print", hl.dsp.exec_cmd("hyprshot -m region --freeze --clipboard-only"))
 hl.bind("SHIFT + Print", hl.dsp.exec_cmd("hyprshot -m window --freeze --clipboard-only"))
+hl.bind("CONTROL + SHIFT + Print", hl.dsp.exec_cmd("hyprshot -m active -m output --clipboard-only"))
 
 hl.bind(mainMod .. " + left",  hl.dsp.focus({ direction = "left" }))
 hl.bind(mainMod .. " + right", hl.dsp.focus({ direction = "right" }))
