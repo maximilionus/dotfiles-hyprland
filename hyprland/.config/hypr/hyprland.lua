@@ -82,11 +82,6 @@ hl.monitor({
     scale    = "1",
 })
 
-hl.monitor({
-    output   = "HDMI-A-1",
-    disabled = false,
-})
-
 
 hl.on("hyprland.start", function () 
   hl.exec_cmd("/usr/lib/xdg-desktop-portal-hyprland")
