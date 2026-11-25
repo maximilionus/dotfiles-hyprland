@@ -300,6 +300,11 @@ hl.bind(mainMod .. " + SHIFT + I", hl.dsp.window.resize({ x = 0, y = -35, relati
 hl.bind(mainMod .. " + SHIFT + O", hl.dsp.window.resize({ x = 35, y = 0, relative=true }))
 
 -- Switch workspaces
+hl.bind(mainMod .. " + ALT + right",  hl.dsp.focus({ workspace = "e+1" }))
+hl.bind(mainMod .. " + ALT + left",  hl.dsp.focus({ workspace = "e-1" }))
+hl.bind(mainMod .. " + ALT + l",  hl.dsp.focus({ workspace = "e+1" }))
+hl.bind(mainMod .. " + ALT + h",  hl.dsp.focus({ workspace = "e-1" }))
+
 for i = 1, 10 do
     local key = i % 10
 
