@@ -3,6 +3,9 @@ configuration {
   font: "sans-serif 14";
   combi-modi: "drun,window";
   drun-show-actions: true;
+  disable-history: true;
+  max-history: 0;
+  sort: true;
 }
 
 @theme "~/.config/rofi/themes/mxml.rasi"
